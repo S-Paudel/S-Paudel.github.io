@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:02:30+00:00",
+ "updated": "2026-12-05T00:08:57+00:00",
  "baseline": "2026-10-09",
  "species": [
   {
@@ -85,7 +85,7 @@
    "by": "josewr",
    "taxon": "Oryctes rhinoceros",
    "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/766992298/small.jpg",
-   "in_gbif": false,
+   "in_gbif": true,
    "first_seen": "2026-11-24",
    "ev": "confirmed"
   },
@@ -2282,6 +2282,13 @@
   }
  ],
  "scans": [
+  {
+   "date": "2026-12-05T00:08:57+00:00",
+   "fetched": 97,
+   "new": 0,
+   "alerts": 0,
+   "complete": true
+  },
   {
    "date": "2026-12-03T19:02:30+00:00",
    "fetched": 97,
