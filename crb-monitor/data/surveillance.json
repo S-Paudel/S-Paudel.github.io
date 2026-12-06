@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:27:28+00:00",
+ "updated": "2026-12-06T23:37:52+00:00",
  "baseline": "2026-10-09",
  "species": [
   {
@@ -67,6 +67,28 @@
   "VI"
  ],
  "records": [
+  {
+   "uid": "inat:418846700",
+   "sp": "Oryctes rhinoceros",
+   "src": "inaturalist",
+   "id": 418846700,
+   "url": "https://www.inaturalist.org/observations/418846700",
+   "area": "MX",
+   "lat": 20.7094533333,
+   "lon": -105.2747583333,
+   "date": "2026-12-05",
+   "added": "2026-12-05",
+   "grade": "research",
+   "captive": false,
+   "obscured": false,
+   "place": "Calle Ópalo, Mezcales, Nay., MX",
+   "by": "andyplantbased",
+   "taxon": "Oryctes rhinoceros",
+   "photo": "https://static.inaturalist.org/photos/771765846/small.jpg",
+   "in_gbif": false,
+   "first_seen": "2026-12-06",
+   "ev": "confirmed"
+  },
   {
    "uid": "inat:416465284",
    "sp": "Oryctes rhinoceros",
@@ -2183,6 +2205,17 @@
  ],
  "alerts": [
   {
+   "date": "2026-12-06",
+   "type": "new_record",
+   "level": "high",
+   "sp": "Oryctes rhinoceros",
+   "area": "MX",
+   "uids": [
+    "inat:418846700"
+   ],
+   "text": "New confirmed record of Oryctes rhinoceros in Mexico — Calle Ópalo, Mezcales, Nay., MX"
+  },
+  {
    "date": "2026-11-28",
    "type": "withdrawn",
    "level": "low",
@@ -2282,6 +2315,13 @@
   }
  ],
  "scans": [
+  {
+   "date": "2026-12-06T23:37:52+00:00",
+   "fetched": 98,
+   "new": 1,
+   "alerts": 1,
+   "complete": true
+  },
   {
    "date": "2026-12-05T23:27:28+00:00",
    "fetched": 97,
