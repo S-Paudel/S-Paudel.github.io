@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:37:52+00:00",
+ "updated": "2026-12-08T05:47:11+00:00",
  "baseline": "2026-10-09",
  "species": [
   {
@@ -68,6 +68,28 @@
  ],
  "records": [
   {
+   "uid": "inat:419219679",
+   "sp": "Oryctes rhinoceros",
+   "src": "inaturalist",
+   "id": 419219679,
+   "url": "https://www.inaturalist.org/observations/419219679",
+   "area": "MX",
+   "lat": 20.75182,
+   "lon": -105.3823,
+   "date": "2026-12-07",
+   "added": "2026-12-07",
+   "grade": "research",
+   "captive": false,
+   "obscured": false,
+   "place": "Calle Pez Vela, Cruz de Huanacaxtle, Nay., MX",
+   "by": "reginameza777",
+   "taxon": "Oryctes rhinoceros",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772540711/small.jpg",
+   "in_gbif": false,
+   "first_seen": "2026-12-08",
+   "ev": "confirmed"
+  },
+  {
    "uid": "inat:418846700",
    "sp": "Oryctes rhinoceros",
    "src": "inaturalist",
@@ -110,6 +132,28 @@
    "in_gbif": true,
    "first_seen": "2026-11-24",
    "ev": "confirmed"
+  },
+  {
+   "uid": "inat:419226122",
+   "sp": "Oryctes rhinoceros",
+   "src": "inaturalist",
+   "id": 419226122,
+   "url": "https://www.inaturalist.org/observations/419226122",
+   "area": "US48",
+   "lat": 39.0938801869,
+   "lon": -94.6334695316,
+   "date": "2026-11-21",
+   "added": "2026-12-07",
+   "grade": "needs_id",
+   "captive": false,
+   "obscured": false,
+   "place": "Ray Ave, Kansas City, KS, US",
+   "by": "jholin",
+   "taxon": "Oryctes rhinoceros",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/772553735/small.jpg",
+   "in_gbif": false,
+   "first_seen": "2026-12-08",
+   "ev": "unconfirmed"
   },
   {
    "uid": "inat:415888687",
@@ -2205,6 +2249,28 @@
  ],
  "alerts": [
   {
+   "date": "2026-12-08",
+   "type": "new_record",
+   "level": "low",
+   "sp": "Oryctes rhinoceros",
+   "area": "US48",
+   "uids": [
+    "inat:419226122"
+   ],
+   "text": "New unconfirmed record of Oryctes rhinoceros in United States (continental) — Ray Ave, Kansas City, KS, US"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "new_record",
+   "level": "high",
+   "sp": "Oryctes rhinoceros",
+   "area": "MX",
+   "uids": [
+    "inat:419219679"
+   ],
+   "text": "New confirmed record of Oryctes rhinoceros in Mexico — Calle Pez Vela, Cruz de Huanacaxtle, Nay., MX"
+  },
+  {
    "date": "2026-12-06",
    "type": "new_record",
    "level": "high",
@@ -2315,6 +2381,13 @@
   }
  ],
  "scans": [
+  {
+   "date": "2026-12-08T05:47:11+00:00",
+   "fetched": 100,
+   "new": 2,
+   "alerts": 2,
+   "complete": true
+  },
   {
    "date": "2026-12-06T23:37:52+00:00",
    "fetched": 98,
