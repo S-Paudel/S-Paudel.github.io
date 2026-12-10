@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:53:37+00:00",
+ "updated": "2026-12-10T07:06:17+00:00",
  "baseline": "2026-10-09",
  "species": [
   {
@@ -109,6 +109,28 @@
    "photo": "https://static.inaturalist.org/photos/771765846/small.jpg",
    "in_gbif": false,
    "first_seen": "2026-12-06",
+   "ev": "confirmed"
+  },
+  {
+   "uid": "inat:418667684",
+   "sp": "Oryctes rhinoceros",
+   "src": "inaturalist",
+   "id": 418667684,
+   "url": "https://www.inaturalist.org/observations/418667684",
+   "area": "MX",
+   "lat": 20.727432251,
+   "lon": -105.2829437256,
+   "date": "2026-12-04",
+   "added": "2026-12-04",
+   "grade": "research",
+   "captive": false,
+   "obscured": false,
+   "place": "Mezcales",
+   "by": "towappon",
+   "taxon": "Oryctes rhinoceros",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771404331/small.jpg",
+   "in_gbif": false,
+   "first_seen": "2026-12-10",
    "ev": "confirmed"
   },
   {
@@ -2250,6 +2272,17 @@
  ],
  "alerts": [
   {
+   "date": "2026-12-10",
+   "type": "new_record",
+   "level": "high",
+   "sp": "Oryctes rhinoceros",
+   "area": "MX",
+   "uids": [
+    "inat:418667684"
+   ],
+   "text": "New confirmed record of Oryctes rhinoceros in Mexico — Mezcales"
+  },
+  {
    "date": "2026-12-09",
    "type": "withdrawn",
    "level": "low",
@@ -2393,6 +2426,13 @@
   }
  ],
  "scans": [
+  {
+   "date": "2026-12-10T07:06:17+00:00",
+   "fetched": 100,
+   "new": 1,
+   "alerts": 1,
+   "complete": true
+  },
   {
    "date": "2026-12-09T02:53:37+00:00",
    "fetched": 99,
