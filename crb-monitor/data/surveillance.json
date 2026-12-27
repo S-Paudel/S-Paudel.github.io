@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:04:01+00:00",
+ "updated": "2026-12-27T21:34:37+00:00",
  "baseline": "2026-10-09",
  "species": [
   {
@@ -128,7 +128,7 @@
    "place": "Calle Ópalo, Mezcales, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/771765846/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771765846/small.jpg",
    "in_gbif": false,
    "first_seen": "2026-12-06",
    "ev": "confirmed"
@@ -284,7 +284,7 @@
    "place": "Calle Ópalo, Mezcales, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/754672985/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/754672985/small.jpg",
    "in_gbif": false,
    "first_seen": "2026-10-23",
    "ev": "confirmed"
@@ -394,7 +394,7 @@
    "place": "Calle Coto Circoni, Mezcales, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/641926584/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/641926584/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -416,7 +416,7 @@
    "place": "Profesor Juan Hernández García, Mezcales, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/641926434/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/641926434/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -570,7 +570,7 @@
    "place": "Bahía de Banderas, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/605459822/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/605459822/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -614,7 +614,7 @@
    "place": "Paseo de La Bahía, Mezcales, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/605970365/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/605970365/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -636,7 +636,7 @@
    "place": "Avenida Tepic, Bahía de Banderas, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/580542605/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/580542605/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -702,7 +702,7 @@
    "place": "Bahía de Banderas, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/536268383/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/536268383/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -724,7 +724,7 @@
    "place": "Bahía de Banderas, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/526303494/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/526303494/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -746,7 +746,7 @@
    "place": "Las Juntas, Puerto Vallarta, Jal., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/524686986/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/524686986/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -768,7 +768,7 @@
    "place": "Bahía de Banderas, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/513869797/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/513869797/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -790,7 +790,7 @@
    "place": "Avenida Paseo de la Bahía, Mezcales, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/506529100/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/506529100/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -900,7 +900,7 @@
    "place": "Avenida Paseo de la Bahía, Mezcales, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/477998544/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/477998544/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -922,7 +922,7 @@
    "place": "Calle Coto Verdelita, Mezcales, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/477719796/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/477719796/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -944,7 +944,7 @@
    "place": "Avenida Paseo de la Bahía, Mezcales, Nay., MX",
    "by": "andyplantbased",
    "taxon": "Oryctes rhinoceros",
-   "photo": "https://static.inaturalist.org/photos/476176741/small.jpg",
+   "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/476176741/small.jpg",
    "in_gbif": false,
    "first_seen": "baseline",
    "ev": "confirmed"
@@ -2492,6 +2492,13 @@
   }
  ],
  "scans": [
+  {
+   "date": "2026-12-27T21:34:37+00:00",
+   "fetched": 102,
+   "new": 0,
+   "alerts": 0,
+   "complete": true
+  },
   {
    "date": "2026-12-26T21:04:01+00:00",
    "fetched": 102,
